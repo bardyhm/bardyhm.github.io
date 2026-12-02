@@ -21,7 +21,7 @@ Computer Engineering student at **Bahçeşehir University**. This page collects 
 | 4 | Array List | A dynamic array list: insert, remove, search | [View](data-structure-lab/lab04-array-list/) |
 | 5 | Linked List | Singly linked list: inserts, delete, deep copy | [View](data-structure-lab/lab05-linked-list/) |
 | 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [View](data-structure-lab/lab06-array-linked-list-recursion/) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [View](data-structure-lab/lab07-stacks-queues/) |
+| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [View](data-structure-lab/lab07-stack-queues/) |
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [View](data-structure-lab/lab08-searching-hashing/) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [View](data-structure-lab/lab09-sorting/) |
 
